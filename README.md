@@ -132,7 +132,7 @@ pip install -r requirements.txt
 Run:
 
 ```bash id="h6k3rp"
-python train.py
+python train_model.py
 ```
 
 This will:
